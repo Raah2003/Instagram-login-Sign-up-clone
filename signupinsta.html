@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign-up</title>
+    <!-- <link rel="stylesheet" href="signupintsa.css"> -->
+     <style>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* Body */
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  background-size: 400% 400%;
+  animation: gradientMove 10s infinite alternate;
+}
+@keyframes gradientMove{
+    0% { background-position: left; }
+  100% { background-position: right; } 
+}
+/* Sign-up Box */
+#b1 {
+  background: #fff;
+  padding: 35px;
+  width: 340px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  animation: fadeIn 1.5s ease-in-out;
+}
+@keyframes fadeIn{
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Logo Floating */
+#b1 img {
+  margin-bottom: 15px;
+  animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+/* Paragraph */
+#b1 p {
+  font-size: 14px;
+  color: #555;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.3s ease-in-out;
+}
+
+input:focus {
+  border-color: #dc2743;
+  box-shadow: 0 0 10px rgba(220,39,67,0.5);
+  transform: scale(1.05);
+}
+
+/* Sign Up Button */
+#sign {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #bc1888);
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  animation: pulse 2s infinite;
+}
+
+#sign:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(220,39,67,0.5);
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(220,39,67,0.6); }
+  70% { box-shadow: 0 0 0 15px rgba(220,39,67,0); }
+  100% { box-shadow: 0 0 0 0 rgba(220,39,67,0); }
+}
+
+/* Secondary Box */
+#b2 {
+  margin-top: 15px;
+  background: #fff;
+  padding: 15px;
+  width: 340px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  animation: fadeUp 1.8s ease-in-out;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#b2 a {
+  color: #dc2743;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  color: #fff;
+  font-size: 13px;
+  text-align: center;
+  opacity: 0.9;
+  animation: fadeInFooter 2s ease-in-out;
+}
+
+@keyframes fadeInFooter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}</style>
+</head>
+<body>
+    <div id = "b1"> <h1><img src="https://www.logo.wine/a/logo/Instagram/Instagram-Wordmark-Black-Logo.wine.svg" alt="img" width="200 px"></h1>
+         <p>Sign up to see photos and videos <br> from your friends.</p>
+         <input type="email", type="phone", placeholder="Phone number or email"><br>
+         <input type="password" placeholder="Password"><br>
+         <input type="text" placeholder="Fullname"><br>
+         <input type="username" placeholder="Username">
+         <p>People who use our service may have uploaded <br>
+             your contact information to Instagram. <a href="https://www.facebook.com/help/instagram/261704639352628">Learn more</a></p>
+        <!-- <p></p> -->
+         <button id = "sign">Sign Up</button></div>
+    <div id = "b2">
+        <p>Have an account?<br><a href="C:\Users\Dell\OneDrive\Desktop\SIGMA WEB DEV\2. CSS_Raah1.0\practice\p2.html">Log in</a>
+        </p>
+    </div>
+    <hr>
+    <footer>
+        <p>&copy; Instagram All Reserved Meta | 2025 | IND | UK | USA</p>
+    </footer>
+
+</body>
+</html>
